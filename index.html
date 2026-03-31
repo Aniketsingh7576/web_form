@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Web Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <form id="myForm">
+        <h2>Web Form</h2>
+
+        <input type="text" id="name" placeholder="Name" required>
+            <input type="email" id="email" placeholder="Email" required>
+              <input type="date" id="dob" required>
+             <input type="password" id="password" placeholder="Password" required>
+                     <input type="text" id="designation" placeholder="Designation" required>
+  
+        <button type="submit">Submit</button>
+    </form>
+</div>
+
+<div id="popup" class="popup">
+    <div class="popup-content">
+        <h3>Form Details</h3>
+           <p id="result">
+
+        <h4 class="thankyou">Thank You!</h4>
+           <p class="sub">Thank you for submitting</p>
+
+        <button onclick="closePopup()">Close</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
